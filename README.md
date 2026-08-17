@@ -4,3 +4,5 @@ frida script file.
 decrypt and dump original database.
 # dump_flatbuffers.py
 dump scripts from decrypted database.
+# ScenarioScriptExcel
+Flatbuffer schema of ScenarioScriptExcel struct
