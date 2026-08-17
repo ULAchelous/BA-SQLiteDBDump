@@ -1,0 +1,21 @@
+namespace MX.Data.Excel;
+ 
+table ScenarioScriptExcel {
+  GroupId:long;
+  SelectionGroup:long;
+  BGMId:long;
+  Sound:string;
+  Transition:uint;
+  BGName:uint;
+  BGEffect:uint;
+  PopupFileName:string;
+  ScriptKr:string;
+  TextJp:string;
+  TextTh:string;
+  TextTw:string;
+  TextEn:string;
+  VoiceId:uint;
+  TeenMode:bool;
+}
+ 
+root_type ScenarioScriptExcel;
