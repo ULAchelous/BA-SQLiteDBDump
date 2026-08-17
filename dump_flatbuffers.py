@@ -8,7 +8,7 @@ import sqlite3
 import MX.Data.Excel.ScenarioScriptExcel as ScenarioScriptExcel
 
 DB_PATH     = r"ExcelDB_decrypted.db"
-OUT_DIR     = r"D:\BA_RESOURCE\scenario_json"
+OUT_DIR     = r"scenario_json"
 TITLE_LANG  = "TextJp"
 
 
